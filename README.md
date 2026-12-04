@@ -182,6 +182,7 @@
 | [0449-serialize-and-deserialize-bst](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0449-serialize-and-deserialize-bst) |
 | [0451-sort-characters-by-frequency](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0451-sort-characters-by-frequency) |
 | [0459-repeated-substring-pattern](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0459-repeated-substring-pattern) |
+| [0551-student-attendance-record-i](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0551-student-attendance-record-i) |
 | [0556-next-greater-element-iii](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0556-next-greater-element-iii) |
 | [0564-find-the-closest-palindrome](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0564-find-the-closest-palindrome) |
 | [0583-delete-operation-for-two-strings](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0583-delete-operation-for-two-strings) |
