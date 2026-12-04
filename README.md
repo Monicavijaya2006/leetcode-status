@@ -56,6 +56,7 @@
 | [0560-subarray-sum-equals-k](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0560-subarray-sum-equals-k) |
 | [0575-distribute-candies](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0575-distribute-candies) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0682-baseball-game](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0682-baseball-game) |
 | [1331-rank-transform-of-an-array](https://github.com/Monicavijaya2006/leetcode-status/tree/master/1331-rank-transform-of-an-array) |
 | [1632-rank-transform-of-a-matrix](https://github.com/Monicavijaya2006/leetcode-status/tree/master/1632-rank-transform-of-a-matrix) |
 | [2812-find-the-safest-path-in-a-grid](https://github.com/Monicavijaya2006/leetcode-status/tree/master/2812-find-the-safest-path-in-a-grid) |
@@ -316,6 +317,7 @@
 | [0445-add-two-numbers-ii](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0445-add-two-numbers-ii) |
 | [0456-132-pattern](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0456-132-pattern) |
 | [0581-shortest-unsorted-continuous-subarray](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0581-shortest-unsorted-continuous-subarray) |
+| [0682-baseball-game](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0682-baseball-game) |
 | [1081-smallest-subsequence-of-distinct-characters](https://github.com/Monicavijaya2006/leetcode-status/tree/master/1081-smallest-subsequence-of-distinct-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -368,6 +370,7 @@
 |  |
 | ------- |
 | [0043-multiply-strings](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0043-multiply-strings) |
+| [0682-baseball-game](https://github.com/Monicavijaya2006/leetcode-status/tree/master/0682-baseball-game) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Monicavijaya2006/leetcode-status/tree/master/2243-calculate-digit-sum-of-a-string) |
 ## Union-Find
 |  |
